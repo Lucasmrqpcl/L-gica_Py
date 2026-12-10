@@ -1,13 +1,13 @@
- **Sistema de Login com Python e Lógica Booleana**
+# Python Login System with Boolean Logic
 
-Projeto em Python que simula um **sistema de login**, aplicando **operadores lógicos (`and`, `or`, `not`)** e estruturas condicionais (`if`, `elif`, `else`).
+A Python project that simulates a login system by applying logical operators (`and`, `or`, and `not`) and conditional structures (`if`, `elif`, and `else`).
 
-O sistema verifica:
+The system checks:
 
-* Se a conta está bloqueada
-* Se o login é válido
-* Se a senha está correta
+- Whether the account is locked
+- Whether the login is valid
+- Whether the password is correct
 
-Dependendo das combinações, exibe mensagens de **acesso permitido ou negado**.
+Depending on the combination of conditions, it displays messages indicating whether access was granted or denied.
 
-💡 Excelente exercício para treinar **lógica booleana, condicionais e tomada de decisão em Python**, podendo ser expandido para cenários mais complexos de autenticação.
+💡 An excellent exercise for practicing Boolean logic, conditionals, and decision-making in Python. It can be expanded to more complex authentication scenarios.
